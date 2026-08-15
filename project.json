@@ -1,0 +1,8 @@
+{
+  "category": "vision",
+  "name": "pothole-detection-road-safety",
+  "title": "Pothole Detection for Road Safety",
+  "description": "Detects potholes in road images to support maintenance workflows.",
+  "stack": "Python, OpenCV, TensorFlow, Gradio",
+  "kind": "python"
+}
